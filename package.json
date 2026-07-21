@@ -1,0 +1,40 @@
+{
+  "name": "mediagrabbag",
+  "version": "1.0.0",
+  "description": "A website for purchasing media",
+  "homepage": "https://github.com/MitchellBurkholder/CST-391-MediaGrabBag#readme",
+  "bugs": {
+    "url": "https://github.com/MitchellBurkholder/CST-391-MediaGrabBag/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/MitchellBurkholder/CST-391-MediaGrabBag.git"
+  },
+  "author": "MitchellBurkholder",
+  "type": "module",
+  "main": "app.ts",
+  "scripts": {
+    "start:watch": "nodemon ./src/app.ts",
+    "start": "npx ts-node ./src/app.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "mysql": "^2.18.1",
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node-lts": "latest",
+    "@types/cors": "^2.8.12",
+    "@types/dotenv": "^8.2.0",
+    "@types/express": "^5.0.6",
+    "@types/mysql": "^2.15.27",
+    "@types/uuid": "^8.3.4",
+    "nodemon": "^2.0.16",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
